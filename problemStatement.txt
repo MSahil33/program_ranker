@@ -1,0 +1,9 @@
+Create a Python program that processes a dataset of student grades and provides the following functionality:
+
+1. Read student data from a CSV file containing columns: student_id, name, subject, grade
+2. Calculate and display the average grade for each subject
+3. Find the student with the highest grade in each subject
+4. Generate a summary report showing total students, average overall grade, and grade distribution
+5. Export the processed results to a new CSV file with additional calculated fields
+
+The program should handle missing data gracefully and provide clear error messages for invalid inputs.
